@@ -10,7 +10,7 @@ export const projects = [
         id: 2,
         title: "ArtManager",
         description: "Sistema integrado para controle de estoque de materiais e um catálogo digital interativo para clientes",
-        technologies: ["Java", "JUnit", "Maven", "Jackson"],
+        technologies: ["HTML", "CSS", "JavaScript, Node.js"],
         link: "https://github.com/devpablovieira/Trabalho-Modelagem-de-Sistemas"
     },
     {

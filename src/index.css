@@ -28,4 +28,4 @@
   --font-primary: 'poppins', sans-serif;
 }
 
-
+html { scroll-behavior: smooth; }

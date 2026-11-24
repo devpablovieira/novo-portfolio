@@ -15,7 +15,7 @@ export function ProjectCard({ project }) {
             </div>
             <div className="px-6 pb-6">
                 <a href={project.link} target="_blank" rel="noreferrer" className="text-sm font-medium text-content hover:text-accent transition-colors">
-                Código (GitHub)
+                Ver Projeto &ensp; →
                 </a>
             </div>
         </div>

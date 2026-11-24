@@ -3,6 +3,7 @@ import './App.css'
 import { useState, useEffect } from 'react'
 import { Header } from './components/Header'
 import { Hero } from './components/Hero'
+import { Skills } from './components/Skills'
 import { Projects } from './components/Projects'
 
 function App() {
@@ -24,12 +25,13 @@ function App() {
   }
 
   return (
-    <div className="min-h-screen font-primary bg-main text-content transition-colors duration-200">
+    <div id="app" className="min-h-screen font-primary bg-main text-content transition-colors duration-200">
       <Header theme={theme} toggleTheme={toggleTheme} />
 
       <main>
         <Hero/>
         <Projects/>
+        <Skills/>
       </main>
 
     </div>

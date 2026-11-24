@@ -17,7 +17,6 @@ export function Hero() {
                 Sou graduando em Ciência da Computação e em Ciências Exatas pela Universidade Federal de Juiz de Fora (UFJF) e Técnico em Desenvolvimento de Sistemas pelo SENAI. Com experiência em projetos acadêmicos e pessoais, busco constantemente aprimorar minhas habilidades e contribuir para soluções escaláveis e eficientes.
                 </p>
 
-                {/* Botões de Ação (CTA) */}
                 {/* <div className="flex gap-4">
                 <a href="#projetos" className="px-6 py-3 bg-accent text-white rounded-lg font-medium hover:opacity-90 transition-opacity">
                     Ver Projetos
