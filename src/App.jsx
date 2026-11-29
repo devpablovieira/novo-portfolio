@@ -28,7 +28,7 @@ function App() {
   }
 
   return (
-    <div id="app" className="min-h-screen font-primary bg-main text-content transition-colors duration-100">
+    <div id="app" className="min-h-screen font-primary bg-main text-content transition-colors duration-300">
       <Header theme={theme} toggleTheme={toggleTheme} />
 
       <main>
