@@ -22,8 +22,8 @@ export function Contact() {
     return (
         <section id="contato" className="max-w-6xl mx-auto">
             <div className="grid-cols-1 md:grid-cols-2 gap-12 p-5">
-                <h1 className="text-3xl font-bold text-content mb-6">Contato</h1>
-                <h2>Estou sempre a disposição para novas conexões com outros profissionais da área. Fique a vontade para entrar em contato comigo através das seguintes formas:</h2>
+                <h2 className="text-3xl font-bold text-content mb-6">Contato</h2>
+                <p>Estou sempre a disposição para novas conexões com outros profissionais da área. Fique a vontade para entrar em contato comigo através das seguintes formas:</p>
                 <div className="flex flex-wrap gap-4 p-6">
                         <a href="https://www.linkedin.com/in/devpablovieira/" target="_blank" rel="noreferrer" className="flex items-center bg-surface font-medium rounded-lg shadow-md gap-2 p-5 transition-colors">
                             <FontAwesomeIcon icon={faSquareLinkedin} />
